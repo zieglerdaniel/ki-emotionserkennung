@@ -1,0 +1,98 @@
+[
+  {
+    "id": "disgust/aufnahme_2.csv",
+    "problem": {
+      "auge_links_oeffnung": 0.53021,
+      "auge_rechts_oeffnung": 0.49939,
+      "stirn_horizontal": 0.02383,
+      "nasenwurzel_horizontal": 0.47399,
+      "nasenwurzel_vertikal": 0.3248,
+      "wange_links_vertikal": 0.0,
+      "wange_rechts_vertikal": 0.99998,
+      "kopfneigung_wert": 0.0,
+      "mund_oeffnung_geglaettet": 0.02711
+    },
+    "loesung": "disgust",
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\disgust\\aufnahme_2.csv"
+  },
+  {
+    "id": "joy/aufnahme_2.csv",
+    "problem": {
+      "auge_links_oeffnung": 0.81518,
+      "auge_rechts_oeffnung": 0.82926,
+      "stirn_horizontal": 0.13645,
+      "nasenwurzel_horizontal": 0.0,
+      "nasenwurzel_vertikal": 0.0,
+      "wange_links_vertikal": 0.69242,
+      "wange_rechts_vertikal": 0.54391,
+      "kopfneigung_wert": 0.0,
+      "mund_oeffnung_geglaettet": 0.29629
+    },
+    "loesung": "joy",
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\joy\\aufnahme_2.csv"
+  },
+  {
+    "id": "surprise/aufnahme_1.csv",
+    "problem": {
+      "auge_links_oeffnung": 1.0,
+      "auge_rechts_oeffnung": 1.0,
+      "stirn_horizontal": 0.33724,
+      "nasenwurzel_horizontal": 0.0,
+      "nasenwurzel_vertikal": 3e-05,
+      "wange_links_vertikal": 0.0,
+      "wange_rechts_vertikal": 0.06023,
+      "kopfneigung_wert": 0.0,
+      "mund_oeffnung_geglaettet": 0.30398
+    },
+    "loesung": "surprise",
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\surprise\\aufnahme_1.csv"
+  },
+  {
+    "id": "fear/aufnahme_2.csv",
+    "problem": {
+      "auge_links_oeffnung": 0.93949,
+      "auge_rechts_oeffnung": 0.9793,
+      "stirn_horizontal": 0.15625,
+      "nasenwurzel_horizontal": 0.0,
+      "nasenwurzel_vertikal": 0.00045,
+      "wange_links_vertikal": 0.0,
+      "wange_rechts_vertikal": 0.0,
+      "kopfneigung_wert": 0.0,
+      "mund_oeffnung_geglaettet": 0.10226
+    },
+    "loesung": "fear",
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\fear\\aufnahme_2.csv"
+  },
+  {
+    "id": "sadness/aufnahme_2.csv",
+    "problem": {
+      "auge_links_oeffnung": 0.77805,
+      "auge_rechts_oeffnung": 0.82521,
+      "stirn_horizontal": 0.03431,
+      "nasenwurzel_horizontal": 0.0014,
+      "nasenwurzel_vertikal": 0.0,
+      "wange_links_vertikal": 0.0,
+      "wange_rechts_vertikal": 0.54525,
+      "kopfneigung_wert": 0.0,
+      "mund_oeffnung_geglaettet": 0.02175
+    },
+    "loesung": "sadness",
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\sadness\\aufnahme_2.csv"
+  },
+  {
+    "id": "anger/aufnahme_2.csv",
+    "problem": {
+      "auge_links_oeffnung": 0.57735,
+      "auge_rechts_oeffnung": 0.5306,
+      "stirn_horizontal": 0.03537,
+      "nasenwurzel_horizontal": 0.03086,
+      "nasenwurzel_vertikal": 6e-05,
+      "wange_links_vertikal": 0.25664,
+      "wange_rechts_vertikal": 0.1538,
+      "kopfneigung_wert": 0.0,
+      "mund_oeffnung_geglaettet": 0.39025
+    },
+    "loesung": "anger",
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\anger\\aufnahme_2.csv"
+  }
+]
