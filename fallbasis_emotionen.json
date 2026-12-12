@@ -13,7 +13,7 @@
       "mund_oeffnung_geglaettet": 0.02711
     },
     "loesung": "disgust",
-    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\disgust\\aufnahme_2.csv"
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Reichardt\\KI-emo-task\\logs\\training\\disgust\\aufnahme_2.csv"
   },
   {
     "id": "joy/aufnahme_2.csv",
@@ -29,7 +29,7 @@
       "mund_oeffnung_geglaettet": 0.29629
     },
     "loesung": "joy",
-    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\joy\\aufnahme_2.csv"
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Reichardt\\KI-emo-task\\logs\\training\\joy\\aufnahme_2.csv"
   },
   {
     "id": "surprise/aufnahme_1.csv",
@@ -45,7 +45,7 @@
       "mund_oeffnung_geglaettet": 0.30398
     },
     "loesung": "surprise",
-    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\surprise\\aufnahme_1.csv"
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Reichardt\\KI-emo-task\\logs\\training\\surprise\\aufnahme_1.csv"
   },
   {
     "id": "fear/aufnahme_2.csv",
@@ -61,7 +61,7 @@
       "mund_oeffnung_geglaettet": 0.10226
     },
     "loesung": "fear",
-    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\fear\\aufnahme_2.csv"
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Reichardt\\KI-emo-task\\logs\\training\\fear\\aufnahme_2.csv"
   },
   {
     "id": "sadness/aufnahme_2.csv",
@@ -77,7 +77,7 @@
       "mund_oeffnung_geglaettet": 0.02175
     },
     "loesung": "sadness",
-    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\sadness\\aufnahme_2.csv"
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Reichardt\\KI-emo-task\\logs\\training\\sadness\\aufnahme_2.csv"
   },
   {
     "id": "anger/aufnahme_2.csv",
@@ -93,6 +93,6 @@
       "mund_oeffnung_geglaettet": 0.39025
     },
     "loesung": "anger",
-    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Dirk\\KI-emo-task\\logs\\training\\anger\\aufnahme_2.csv"
+    "quelle": "C:\\Users\\danie\\Documents\\DHBW\\5_Semester\\KI\\Pruefungsleistung\\Reichardt\\KI-emo-task\\logs\\training\\anger\\aufnahme_2.csv"
   }
 ]
